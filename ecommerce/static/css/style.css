@@ -1,0 +1,188 @@
+/* GENERAL */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+/* NAVBAR */
+.navbar {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.nav-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* FLASH MESSAGES */
+.flash-container {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.flash-msg {
+    color: green;
+    font-weight: bold;
+}
+
+/* SEARCH BOX ONLY */
+#searchBox {
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    width: 300px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* PRODUCT GRID */
+#productContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* PRODUCT CARD */
+.product {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 15px;
+    width: 200px;
+    text-align: center;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* PRODUCT IMAGE */
+.product img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ADD BUTTON */
+.product a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #007bff;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.product a:hover {
+    background: #0056b3;
+}
+
+/* CART ITEM */
+.cart-item {
+    width: 350px;
+    background: white;
+    padding: 15px;
+    margin: 10px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* QUANTITY CONTROL */
+.qty-control {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.qty-control span {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* BUTTON (➕ ➖) */
+.btn {
+    padding: 5px 10px;
+    background: #ddd;
+    border-radius: 5px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #bbb;
+}
+
+/* REMOVE BUTTON */
+.remove-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 12px;
+    background: red;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.remove-btn:hover {
+    background: darkred;
+}
+
+/* AUTH (LOGIN / REGISTER) */
+.auth-container {
+    width: 320px;
+    margin: 80px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.auth-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.auth-container button {
+    width: 95%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-container button:hover {
+    background: #0056b3;
+}

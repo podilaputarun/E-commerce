@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 style="text-align:center;">Your Orders</h2>
+
+{% if orders %}
+    <div class="cart-container">
+
+        {% for data in orders %}
+        <div class="cart-item">
+
+            <p><b>Order ID:</b> {{ data.order.id }}</p>
+            <p><b>Total:</b> ₹{{ data.order.total }}</p>
+
+            <hr>
+
+            <h4>Items:</h4>
+
+            {% for p, i in data['items'] %}
+                <p>
+                    {{ p.name }} (Qty: {{ i.quantity }})
+                </p>
+            {% endfor %}
+
+        </div>
+        {% endfor %}
+
+    </div>
+{% else %}
+    <h3 style="text-align:center;">No orders yet</h3>
+{% endif %}
+
+{% endblock %}

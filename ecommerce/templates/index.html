@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<input type="text" id="searchBox" placeholder="Search..." onkeyup="searchProducts()">
+
+<div id="productContainer">
+{% for p in products %}
+<div class="product">
+    <img src="{{ url_for('static', filename='images/' + p.image) }}">
+    <h3>{{ p.name }}</h3>
+    <p>₹{{ p.price | int }}</p>
+    <a href="/add/{{ p.id }}">Add to Cart</a>
+</div>
+{% endfor %}
+</div>
+
+{% endblock %}

@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Your Cart</h2>
+
+<div class="cart-container">
+
+{% for p, c in items %}
+<div class="cart-item">
+    <h3>{{ p.name }}</h3>
+
+    <!-- QUANTITY CONTROL -->
+    <div class="qty-control">
+        <a href="/decrease/{{ p.id }}" class="btn">➖</a>
+        <span>{{ c.quantity }}</span>
+        <a href="/increase/{{ p.id }}" class="btn">➕</a>
+    </div>
+
+    <p>Total: ₹{{ (p.price * c.quantity) | int }}</p>
+
+    <!-- REMOVE BUTTON -->
+    <a href="/remove/{{ p.id }}" class="remove-btn"
+        onclick="return confirm('Remove this item?')">
+        Remove
+    </a>
+</div>
+{% endfor %}
+
+</div>
+
+<h2>Grand Total: ₹{{ total | int }}</h2>
+
+<!-- ✅ CHECKOUT BUTTON (CORRECT PLACE) -->
+<div style="text-align:center; margin-top:20px;">
+    <a href="/checkout" class="remove-btn">Checkout</a>
+</div>
+
+{% endblock %}
